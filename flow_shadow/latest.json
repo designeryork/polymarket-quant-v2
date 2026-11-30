@@ -1,46 +1,18 @@
 {
-  "generated_at": "2026-11-30T00:40:19.614043+00:00",
-  "run_id": "46330187237",
-  "elapsed_seconds": 48.15,
-  "universe_markets": 1647,
-  "universe_discovered_at": "2026-11-30T00:39:37.064976+00:00",
+  "generated_at": "2026-11-30T09:41:15.083565+00:00",
+  "run_id": "46392734088",
+  "elapsed_seconds": 45.85,
+  "universe_markets": 1957,
+  "universe_discovered_at": "2026-11-30T09:40:33.033086+00:00",
   "selected_markets": 60,
   "rows": 47,
   "errors": [
     {
-      "condition_id": "0x162e356bfab7ad18fe4e3029d5811d9a95fce95d93858b42924a3b9ffbcf1a93",
+      "condition_id": "0xd64b917e1f7cdf1ad3f51326cf8985ce80e140291d2eaf2bf62821ef02231550",
       "error": "book_unavailable"
     },
     {
-      "condition_id": "0x989e60030a12b3b8c3014ca744df34fce5bc014a803f5a0c717557e11a0a04b8",
-      "error": "book_unavailable"
-    },
-    {
-      "condition_id": "0xeab5e759a35d841c311bd90ca8c3e58d960927ef2af53143e49e8293e8b5258d",
-      "error": "book_unavailable"
-    },
-    {
-      "condition_id": "0xc574bd2c370e346f31f9138a6466ea9ca9398dfc7c14f9ff14e4bae1b5ad36b0",
-      "error": "book_unavailable"
-    },
-    {
-      "condition_id": "0xef750428b94a6323dbaa01a2fc26914bb888c42102d143d978464f5553c22135",
-      "error": "book_unavailable"
-    },
-    {
-      "condition_id": "0x705aef63167b27a2ab5a9b4a59869b9d792a561fc1151642a2290909f7c055ed",
-      "error": "book_unavailable"
-    },
-    {
-      "condition_id": "0x32efce5c16d89771617eb4e28a42db8845b7fceae965b18d64b72baf1775d2c4",
-      "error": "book_unavailable"
-    },
-    {
-      "condition_id": "0x0381838a293c6b954076eed7201a02530f403e92ab83d15a4ad3e6ebd7343adb",
-      "error": "book_unavailable"
-    },
-    {
-      "condition_id": "0xb7d2ce93fae20ac15eb982a266ab09479243c35231c11bfb5a2f1a0e50874ee9",
+      "condition_id": "0x9246a59943972ab33780ca4a491f3c8d8e51ae46828c7f2f466b017e56c70db4",
       "error": "book_unavailable"
     },
     {
@@ -48,15 +20,43 @@
       "error": "book_unavailable"
     },
     {
-      "condition_id": "0x41db441fd76d4352e2cf9d063bb89633c083abbf624632ae653d0c29fdb3c664",
+      "condition_id": "0x0381838a293c6b954076eed7201a02530f403e92ab83d15a4ad3e6ebd7343adb",
       "error": "book_unavailable"
     },
     {
-      "condition_id": "0xfeb959a05cb48e30d1163f60df850b15a46d1890d4679b3d4ff49c85c137fb41",
+      "condition_id": "0xe22520bcad7d1ea61753f41641c343a334611091eb8e4853ee46ffea5e541c87",
       "error": "book_unavailable"
     },
     {
-      "condition_id": "0x9da5d8b9850369fc2c24a98d10b60e9b2f8967c8997e989ee009ef1ed121264b",
+      "condition_id": "0x89ba7b7173d15d330a0966e0a2c8b821d2db810834c42bcf5c13aa35c9d0a779",
+      "error": "book_unavailable"
+    },
+    {
+      "condition_id": "0xec780e5f016065737ec939577b0e3e4fda9aaf6cf2c9a632cdb887cb6bcaeccd",
+      "error": "book_unavailable"
+    },
+    {
+      "condition_id": "0x1bd19d3a0a18ccb8482a031fb7cebdcc8be15ab9db6841dc22b3c4a3d6fbccae",
+      "error": "book_unavailable"
+    },
+    {
+      "condition_id": "0xc17dc52a5db5cbc913e39837da4ee34483c420118fa7bd324930f57ad73d5448",
+      "error": "book_unavailable"
+    },
+    {
+      "condition_id": "0x6f9d3f8478b79527fbfa1b6528fa0b63ca2ce813e4f44a5326af35aac5d96924",
+      "error": "book_unavailable"
+    },
+    {
+      "condition_id": "0x6f5770e6e44f6cb7d27fc2e65bcd2c827137f464ce109ebcbaf9e948fc251793",
+      "error": "book_unavailable"
+    },
+    {
+      "condition_id": "0xc11c78e0e94e85b2cfd9996f7945a2da20a1e0a90b45bcdaa912b0b8da09b18e",
+      "error": "book_unavailable"
+    },
+    {
+      "condition_id": "0x7addb280fd05e22e4e6b41ce7abb250bd674722b6979101794e94419f93f4513",
       "error": "book_unavailable"
     }
   ],
@@ -71,6 +71,6 @@
       60
     ]
   },
-  "jsonl": "state/flow_shadow/flow_shadow_2026-11-30T00-40-19Z_46330187237.jsonl",
-  "jsonl_branch_path": "flow_shadow/observations/2026-11-30/flow_shadow_2026-11-30T00-40-19Z_46330187237.jsonl"
+  "jsonl": "state/flow_shadow/flow_shadow_2026-11-30T09-41-15Z_46392734088.jsonl",
+  "jsonl_branch_path": "flow_shadow/observations/2026-11-30/flow_shadow_2026-11-30T09-41-15Z_46392734088.jsonl"
 }
