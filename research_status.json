@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-13T21:07:50.283783+00:00",
-  "resolved_unique": 5517,
+  "generated_at": "2026-12-19T01:26:02.363614+00:00",
+  "resolved_unique": 5842,
   "target": 1000,
-  "percent": 551.7,
-  "v1_resolved": 2999,
-  "v2_resolved": 2802,
-  "eval_records": 951696,
+  "percent": 584.2,
+  "v1_resolved": 3188,
+  "v2_resolved": 2971,
+  "eval_records": 993396,
   "pending_unresolved": {
-    "v1": 7211,
+    "v1": 7196,
     "v2": 31340
   },
   "gate_reached": true,
