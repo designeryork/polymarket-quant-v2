@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-19T01:26:02.363614+00:00",
-  "resolved_unique": 5842,
+  "generated_at": "2026-12-19T13:20:27.236347+00:00",
+  "resolved_unique": 6235,
   "target": 1000,
-  "percent": 584.2,
-  "v1_resolved": 3188,
-  "v2_resolved": 2971,
+  "percent": 623.5,
+  "v1_resolved": 3385,
+  "v2_resolved": 3167,
   "eval_records": 993396,
   "pending_unresolved": {
-    "v1": 7196,
-    "v2": 31340
+    "v1": 7007,
+    "v2": 31152
   },
   "gate_reached": true,
   "note": "Entry model frozen. Keep paper v2 running (ALLOW_NEW_ENTRIES=true). Do not tune alpha/beta/thresholds on the current sample."
