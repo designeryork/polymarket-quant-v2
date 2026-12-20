@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-20T12:00:00.356835+00:00",
-  "run_id": "50622100529",
-  "elapsed_seconds": 63.42,
-  "universe_markets": 1939,
-  "universe_discovered_at": "2026-12-20T11:59:04.785079+00:00",
+  "generated_at": "2026-12-20T17:13:10.734084+00:00",
+  "run_id": "50655027246",
+  "elapsed_seconds": 48.7,
+  "universe_markets": 1573,
+  "universe_discovered_at": "2026-12-20T17:12:27.092485+00:00",
   "selected_markets": 60,
   "rows": 52,
   "errors": [
     {
-      "condition_id": "0x02832676d7b5cae3921c24a348d4ccbe4e002500000000000000000000002400",
+      "condition_id": "0x02e6f7679c0ae27818e8cd04da9163a9d5000a00000000000000000000000000",
       "error": "book_unavailable"
     },
     {
@@ -16,19 +16,15 @@
       "error": "book_unavailable"
     },
     {
-      "condition_id": "0x01035d572ec273a546ce6e2521ca169bfe000000000000000000000000000000",
-      "error": "book_unavailable"
-    },
-    {
-      "condition_id": "0x019fdf308c1587694cf49c9fb74fcafa54000000000000000000000000000000",
-      "error": "book_unavailable"
-    },
-    {
-      "condition_id": "0x0257d9c468f3633106e2528590f9dc6211002500000000000000000000002400",
+      "condition_id": "0x02832676d7b5cae3921c24a348d4ccbe4e002500000000000000000000002400",
       "error": "book_unavailable"
     },
     {
       "condition_id": "0x02e6f7679c0ae27818e8cd04da9163a9d5000a00000000000000000000000700",
+      "error": "book_unavailable"
+    },
+    {
+      "condition_id": "0x01bd518fca03ec444d4204f357e4f15d6e000000000000000000000000000000",
       "error": "book_unavailable"
     },
     {
@@ -37,6 +33,10 @@
     },
     {
       "condition_id": "0x02fbd4cef63f37a78d686f1b78c0a370af002500000000000000000000000a00",
+      "error": "book_unavailable"
+    },
+    {
+      "condition_id": "0x02fbd4cef63f37a78d686f1b78c0a370af002500000000000000000000001900",
       "error": "book_unavailable"
     }
   ],
@@ -51,6 +51,6 @@
       60
     ]
   },
-  "jsonl": "state/flow_shadow/flow_shadow_2026-12-20T12-00-00Z_50622100529.jsonl",
-  "jsonl_branch_path": "flow_shadow/observations/2026-12-20/flow_shadow_2026-12-20T12-00-00Z_50622100529.jsonl"
+  "jsonl": "state/flow_shadow/flow_shadow_2026-12-20T17-13-10Z_50655027246.jsonl",
+  "jsonl_branch_path": "flow_shadow/observations/2026-12-20/flow_shadow_2026-12-20T17-13-10Z_50655027246.jsonl"
 }
