@@ -1,14 +1,38 @@
 {
-  "generated_at": "2026-12-21T16:01:13.441971+00:00",
-  "run_id": "50840457864",
-  "elapsed_seconds": 65.81,
-  "universe_markets": 1775,
-  "universe_discovered_at": "2026-12-21T16:00:20.553546+00:00",
+  "generated_at": "2026-12-21T22:59:09.972877+00:00",
+  "run_id": "50919848855",
+  "elapsed_seconds": 59.88,
+  "universe_markets": 1845,
+  "universe_discovered_at": "2026-12-21T22:58:18.217554+00:00",
   "selected_markets": 60,
   "rows": 50,
   "errors": [
     {
-      "condition_id": "0x0130788eb3a9b8171da256f581211238b1000000000000000000000000000000",
+      "condition_id": "0x026826f06c7f80260d8a771410cf3e1e23002500000000000000000000002400",
+      "error": "book_unavailable"
+    },
+    {
+      "condition_id": "0x02cf1d0ac13549a1c55f4f42b53d6fe022001e00000000000000000000000e00",
+      "error": "book_unavailable"
+    },
+    {
+      "condition_id": "0x02cf1d0ac13549a1c55f4f42b53d6fe022001e00000000000000000000000d00",
+      "error": "book_unavailable"
+    },
+    {
+      "condition_id": "0x0284073f6c67c099ca633deb1de0cb1f25002500000000000000000000002400",
+      "error": "book_unavailable"
+    },
+    {
+      "condition_id": "0x02cf1d0ac13549a1c55f4f42b53d6fe022001e00000000000000000000001500",
+      "error": "book_unavailable"
+    },
+    {
+      "condition_id": "0x025644f8d9211deb4511682cc8eddcaa8a001e00000000000000000000000700",
+      "error": "book_unavailable"
+    },
+    {
+      "condition_id": "0x4ec8a8d04beb4615ab339e72a94a84fb73344e3447f87ca55d83fcc4c79c7499",
       "error": "book_unavailable"
     },
     {
@@ -16,35 +40,11 @@
       "error": "book_unavailable"
     },
     {
-      "condition_id": "0x8afe6d8d573fba9a6ac94e1eb090642c858aaca2955839369aa6ccfcb6470be0",
+      "condition_id": "0x02fa012cfb4a4c9a4042cb775a2da9f15c000b00000000000000000000000300",
       "error": "book_unavailable"
     },
     {
-      "condition_id": "0xed59b058903e64cb6f40c878a50b96aebf647ad8496d31c795a718d57376506f",
-      "error": "book_unavailable"
-    },
-    {
-      "condition_id": "0x02436cd8de17914624cf1fe7fa78bcd0d3002500000000000000000000002300",
-      "error": "book_unavailable"
-    },
-    {
-      "condition_id": "0x02cf1d0ac13549a1c55f4f42b53d6fe022001e00000000000000000000001600",
-      "error": "book_unavailable"
-    },
-    {
-      "condition_id": "0x513954520654c5694bf04308dd72975ad38f2b11dec8093c022338e16751a274",
-      "error": "book_unavailable"
-    },
-    {
-      "condition_id": "0x02cf1d0ac13549a1c55f4f42b53d6fe022001e00000000000000000000001700",
-      "error": "book_unavailable"
-    },
-    {
-      "condition_id": "0x02b142407534491ef78b7e2891002d9f66002500000000000000000000002300",
-      "error": "book_unavailable"
-    },
-    {
-      "condition_id": "0x0290ead3b76aeb2dac7ffd5d094e259c7a000300000000000000000000000000",
+      "condition_id": "0x029ab15e283e75670cfa52a803537a60e2002500000000000000000000001b00",
       "error": "book_unavailable"
     }
   ],
@@ -59,6 +59,6 @@
       60
     ]
   },
-  "jsonl": "state/flow_shadow/flow_shadow_2026-12-21T16-01-13Z_50840457864.jsonl",
-  "jsonl_branch_path": "flow_shadow/observations/2026-12-21/flow_shadow_2026-12-21T16-01-13Z_50840457864.jsonl"
+  "jsonl": "state/flow_shadow/flow_shadow_2026-12-21T22-59-09Z_50919848855.jsonl",
+  "jsonl_branch_path": "flow_shadow/observations/2026-12-21/flow_shadow_2026-12-21T22-59-09Z_50919848855.jsonl"
 }
