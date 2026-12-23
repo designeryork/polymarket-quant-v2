@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-23T11:19:50.518487+00:00",
-  "run_id": "51319138959",
-  "elapsed_seconds": 60.87,
-  "universe_markets": 2069,
-  "universe_discovered_at": "2026-12-23T11:18:57.098048+00:00",
+  "generated_at": "2026-12-23T18:07:41.186948+00:00",
+  "run_id": "51402406828",
+  "elapsed_seconds": 61.32,
+  "universe_markets": 1829,
+  "universe_discovered_at": "2026-12-23T18:06:47.623179+00:00",
   "selected_markets": 60,
   "rows": 54,
   "errors": [
@@ -12,7 +12,7 @@
       "error": "book_unavailable"
     },
     {
-      "condition_id": "0x0213dedea75592bcfbf15ce15fe39aed30000a00000000000000000000000900",
+      "condition_id": "0x025644f8d9211deb4511682cc8eddcaa8a001e00000000000000000000000f00",
       "error": "book_unavailable"
     },
     {
@@ -24,7 +24,7 @@
       "error": "book_unavailable"
     },
     {
-      "condition_id": "0x0155e0f6ab881ed084d0d43da3343f1087000000000000000000000000000000",
+      "condition_id": "0x02bfcadfbbc78482a297c35b76a867bccc001e00000000000000000000000900",
       "error": "book_unavailable"
     },
     {
@@ -43,6 +43,6 @@
       60
     ]
   },
-  "jsonl": "state/flow_shadow/flow_shadow_2026-12-23T11-19-50Z_51319138959.jsonl",
-  "jsonl_branch_path": "flow_shadow/observations/2026-12-23/flow_shadow_2026-12-23T11-19-50Z_51319138959.jsonl"
+  "jsonl": "state/flow_shadow/flow_shadow_2026-12-23T18-07-41Z_51402406828.jsonl",
+  "jsonl_branch_path": "flow_shadow/observations/2026-12-23/flow_shadow_2026-12-23T18-07-41Z_51402406828.jsonl"
 }
