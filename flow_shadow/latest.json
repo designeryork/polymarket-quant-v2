@@ -1,22 +1,18 @@
 {
-  "generated_at": "2026-12-22T23:29:29.999924+00:00",
-  "run_id": "51197781993",
-  "elapsed_seconds": 62.47,
-  "universe_markets": 1787,
-  "universe_discovered_at": "2026-12-22T23:28:35.392623+00:00",
+  "generated_at": "2026-12-23T03:37:18.532243+00:00",
+  "run_id": "51239136877",
+  "elapsed_seconds": 62.5,
+  "universe_markets": 1653,
+  "universe_discovered_at": "2026-12-23T03:36:23.120590+00:00",
   "selected_markets": 60,
-  "rows": 53,
+  "rows": 55,
   "errors": [
     {
+      "condition_id": "0x0213dedea75592bcfbf15ce15fe39aed30000a00000000000000000000000400",
+      "error": "book_unavailable"
+    },
+    {
       "condition_id": "0x026455e70331134d43bd9e43f899b73489002500000000000000000000002400",
-      "error": "book_unavailable"
-    },
-    {
-      "condition_id": "0x023f7cac6a67de1bd3f54e26c5162043e1002500000000000000000000002400",
-      "error": "book_unavailable"
-    },
-    {
-      "condition_id": "0x0284073f6c67c099ca633deb1de0cb1f25002500000000000000000000002400",
       "error": "book_unavailable"
     },
     {
@@ -24,15 +20,11 @@
       "error": "book_unavailable"
     },
     {
-      "condition_id": "0x01f288fa719283c5f67661282f441f79f5000000000000000000000000000000",
+      "condition_id": "0x02bfcadfbbc78482a297c35b76a867bccc001e00000000000000000000000700",
       "error": "book_unavailable"
     },
     {
       "condition_id": "0x025644f8d9211deb4511682cc8eddcaa8a001e00000000000000000000000d00",
-      "error": "book_unavailable"
-    },
-    {
-      "condition_id": "0x025644f8d9211deb4511682cc8eddcaa8a001e00000000000000000000000c00",
       "error": "book_unavailable"
     }
   ],
@@ -47,6 +39,6 @@
       60
     ]
   },
-  "jsonl": "state/flow_shadow/flow_shadow_2026-12-22T23-29-29Z_51197781993.jsonl",
-  "jsonl_branch_path": "flow_shadow/observations/2026-12-22/flow_shadow_2026-12-22T23-29-29Z_51197781993.jsonl"
+  "jsonl": "state/flow_shadow/flow_shadow_2026-12-23T03-37-18Z_51239136877.jsonl",
+  "jsonl_branch_path": "flow_shadow/observations/2026-12-23/flow_shadow_2026-12-23T03-37-18Z_51239136877.jsonl"
 }
