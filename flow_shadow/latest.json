@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-30T08:32:44.568682+00:00",
-  "run_id": "52712443273",
-  "elapsed_seconds": 54.37,
-  "universe_markets": 2056,
-  "universe_discovered_at": "2026-12-30T08:31:56.173170+00:00",
+  "generated_at": "2026-12-30T16:55:11.409800+00:00",
+  "run_id": "52796373051",
+  "elapsed_seconds": 62.83,
+  "universe_markets": 1900,
+  "universe_discovered_at": "2026-12-30T16:54:16.406031+00:00",
   "selected_markets": 60,
-  "rows": 54,
+  "rows": 53,
   "errors": [
     {
-      "condition_id": "0xafefe6fc14ffb9bd92f2ad0578696345ed3484a566d393c16e717ccdc67c68ec",
+      "condition_id": "0x4fad54e1e9a98ae01eca550e0d48907b17c1c2a47f67040995f9aa8544a1af7c",
       "error": "book_unavailable"
     },
     {
@@ -16,7 +16,7 @@
       "error": "book_unavailable"
     },
     {
-      "condition_id": "0x9cb23d04b2ded06147482076688b69b487a8d982c63ebdda2ab3678cf27cf390",
+      "condition_id": "0x7fe9613bcb3537defd3c49897a147804b9ac4a0bf7efad9b0e7ea8ac58a40345",
       "error": "book_unavailable"
     },
     {
@@ -24,11 +24,15 @@
       "error": "book_unavailable"
     },
     {
+      "condition_id": "0x32c24495fa457397bd0b0be80bc7c11c9a6271cb8cee05a2bd9afaad0d7e21ec",
+      "error": "book_unavailable"
+    },
+    {
       "condition_id": "0xc167a7967ffbc3b1a864ffbaf11fa1c9fd6904877692a5ba25e3e7f3d01ed644",
       "error": "book_unavailable"
     },
     {
-      "condition_id": "0x028910885b060c71123e8389bda0b97e0c001e00000000000000000000000800",
+      "condition_id": "0x027bdc0ac9f039dc6d1aa7b94b3a271263008000000000000000000000000800",
       "error": "book_unavailable"
     }
   ],
@@ -43,6 +47,6 @@
       60
     ]
   },
-  "jsonl": "state/flow_shadow/flow_shadow_2026-12-30T08-32-44Z_52712443273.jsonl",
-  "jsonl_branch_path": "flow_shadow/observations/2026-12-30/flow_shadow_2026-12-30T08-32-44Z_52712443273.jsonl"
+  "jsonl": "state/flow_shadow/flow_shadow_2026-12-30T16-55-11Z_52796373051.jsonl",
+  "jsonl_branch_path": "flow_shadow/observations/2026-12-30/flow_shadow_2026-12-30T16-55-11Z_52796373051.jsonl"
 }
